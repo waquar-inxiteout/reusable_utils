@@ -1,8 +1,7 @@
 name: reusable_utils
 description: Small, well-tested string helpers for Flutter and Dart apps - capitalize, title case, snake/camel case, truncate, blank and email checks.
-version: 1.0.0
-# Add before publishing, e.g.:
-# repository: https://github.com/<your-org>/reusable_utils
+version: 1.0.1
+repository: https://github.com/waquar-inxiteout/reusable_utils/tree/main/reusable_utils
 
 environment:
   sdk: ^3.12.2

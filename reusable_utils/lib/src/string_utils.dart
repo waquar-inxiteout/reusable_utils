@@ -103,6 +103,8 @@ abstract final class StringUtils {
   /// ```
   static bool isValidEmail(String input) => _email.hasMatch(input.trim());
 
+  static bool isValidMobile(String input) => _email.hasMatch(input.trim());
+
   static Iterable<String> _words(String input) {
     return input
         .replaceAllMapped(_camelHump, (m) => '${m[1]} ${m[2]}')
